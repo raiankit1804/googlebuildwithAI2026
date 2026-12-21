@@ -163,3 +163,7 @@ See [API_CONTRACT.md](API_CONTRACT.md) for full request/response schemas.
 ## 📜 License
 
 Built for the Google Hackathon. MIT License.
+
+---
+
+**Contact:** Ankit Rai · [raiankit9621@gmail.com](mailto:raiankit9621@gmail.com) · [GitHub](https://github.com/raiankit1804)
